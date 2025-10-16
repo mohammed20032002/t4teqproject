@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: 'Segoe UI', 'Lucida Sans', Arial, sans-serif;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+        .adhead {
+            padding-top: 10px;
+            padding-left: 50px;
+            height: 90px;
+            border-radius: 15px 15px 0 0;
+            background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+            box-shadow: 0 4px 16px rgba(31,38,135,0.18);
+            color:#fff;
+            text-align: left;
+            font-size: 2.5rem;
+            font-family: 'Segoe UI', 'Lucida Sans', Arial, sans-serif;
+
+        }
+        .bookpage {
+            background: rgba(255,255,255,0.18);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 0 0 20px 20px;
+            width: 400px;
+            margin: 40px auto 0 auto;
+            padding: 30px 30px 20px 30px;
+            position: relative;
+            z-index: 1;
+        }
+        .bookpage label {
+            font-size: 1.1rem;
+            color: #ffeb3b;
+            font-weight: 500;
+        }
+        .bookpage input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            color: #333;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .bookpage input[type="text"]:focus {
+            background: #fff;
+        }
+        .bookpage .action-btn {
+            width: 32%;
+            padding: 12px 0;
+            font-size: 1.1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            border: none;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+            margin: 8px 2% 0 2%;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .bookpage .action-btn:hover {
+            background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="adhead">
+        BOOK
+    </div>
+    <div class="bookpage">
+        <form action="/goto/book/" method="GET">
+            <label for="bookId">Book Id:</label>
+            <input type="text" id="bookId" name="bid" placeholder="Enter book id">
+            <label for="bookName">Book Name:</label>
+            <input type="text" id="bookName" name="bname" placeholder="Enter book name">
+            <label for="deptName">Department Name</label>
+            <input type="text" id="deptName" name="deptname" placeholder="Enter Department Name" >
+<!--            <label for="courseName">Course Name:</label>-->
+<!--            <input type="text" id="courseName" name="cname" placeholder="Enter course name">-->
+            <label for="authorName">Author Name:</label>
+            <input type="text" id="authorName" name="aname" placeholder="Enter author name">
+            <label for="count">Count:</label>
+            <input type="text" id="count" name="count" placeholder="no of book">
+            <div style="display: flex; justify-content: space-between;">
+                <input type="submit" name="bt" value="Add" class="action-btn">
+                <input type="submit" name="bt" value="Update" class="action-btn">
+                <input type="submit" name="bt" value="Delete" class="action-btn">
+                <input type="submit" name="bt" value="View" class="action-btn">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

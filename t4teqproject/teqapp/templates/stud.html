@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: 'Segoe UI', 'Lucida Sans', Arial, sans-serif;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+        .student {
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.18);
+            text-align: center;
+            color: #fff;
+            width: 350px;
+            padding: 30px 30px 20px 30px;
+            margin: 7% auto 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .student h1 {
+            font-size: 2.2rem;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+            font-weight: bold;
+            text-shadow: none;
+        }
+        .student label {
+            font-size: 1.1rem;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: #ffeb3b;
+            font-weight: 500;
+        }
+        .student input[type="text"],
+        .student input[type="password"] {
+            width: 80%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.7);
+            color: #333;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .student input[type="text"]:focus,
+        .student input[type="password"]:focus {
+            background: #fff;
+        }
+        .student .btn-warning {
+            width: 80%;
+            padding: 12px;
+            font-size: 1.1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            border: none;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+            transition: background 0.3s, transform 0.2s;
+        }
+        .student .btn-warning:hover {
+            background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+            transform: scale(1.05);
+        }
+        #loginError {
+            color: #ff6a00;
+            margin-top: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="student">
+        <h1>STUDENT LOGIN</h1>
+        <form method="GET" action="/goto/studsearch/" id="studentLoginForm">
+            <label for="studentId">Student ID</label><br>
+            <input type="text" id="studentId" name="studid" placeholder="Enter Student ID"><br>
+            <label for="studentPassword">Password</label><br>
+            <input type="password" id="studentPassword" name="studpwd" placeholder="Enter Password"><br>
+            <input type="submit" value="Login" class="btn btn-warning">
+            <div id="loginError"></div>
+        </form>
+        <h5>{{ msg }}</h5>
+    </div>
+<!--    <script>-->
+<!--        document.getElementById('studentLoginForm').addEventListener('submit', function(e) {-->
+<!--            e.preventDefault();-->
+<!--            var studentId = document.getElementById('studentId').value;-->
+<!--            var studentPassword = document.getElementById('studentPassword').value;-->
+<!--            // Simple hardcoded credentials (change as needed)-->
+<!--            if(studentId === 'student' && studentPassword === 'student123') {-->
+<!--                window.location.href = 'studsearch.html';-->
+<!--            } else {-->
+<!--                documen  t.getElementById('loginError').textContent = 'Invalid Student ID or Password.';-->
+<!--            }-->
+<!--        });-->
+<!--    </script>-->
+</body>
+</html>

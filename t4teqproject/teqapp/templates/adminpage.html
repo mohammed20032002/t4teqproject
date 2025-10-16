@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            position: relative;
+        }
+        /* Optional: add overlay for readability */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: -1;
+        }
+        .adhead{
+            padding-top: 30px;
+            padding-left: 0;
+            height: 80px;
+            border-radius: 0;
+            width: 100vw;
+            max-width: 100vw;
+            margin: 0;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+        }
+        #bt-book {
+            margin-top: 20px;
+            font-size: large;
+            width: 250px;
+            height: fit-content;
+            margin-left: 30px;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .admin{
+            background-color: rgb(186, 186, 186);
+            color: black;
+            width: 350px;
+            height:200px;
+            padding-top: 10px;
+            padding-left: 20px;
+            margin-left: 35%;
+            margin-top: 1%;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+        }
+        #bt1,#bt2{
+            margin-top: 20px;
+            font-size: large;
+            width: 250px;
+            height: fit-content;
+            margin-top: 20px;
+            margin-left: 30px;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+        #bt-student {
+            margin-top: 20px;
+            font-size: large;
+            width: 250px;
+            height: fit-content;
+            margin-left: 30px;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+        #bt1:hover,#bt2:hover, #bt-student:hover, #bt-book:hover {
+            background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="adhead">
+    <h1 style="color:#fff; margin:0; font-size:2.5rem; letter-spacing:2px; text-align:center;">ADMIN</h1>
+    </div>
+
+    <div class="admin">
+        <form method="get" action="/goto/adpg/">
+            <input type="submit" id="bt-book"     name="bt" value="Book">
+            <input type="submit" id="bt1"         name="bt" value="Book Details">
+            <input type="submit" id="bt-student"  name="bt" value="Student">
+            <input type="submit" id="bt2"         name="bt" value="Student Details">
+        </form>
+    </div>
+<!--        <script>-->
+<!--            document.getElementById('bt-student').onclick = function() {-->
+<!--                window.location.href = 'adstud.html';-->
+<!--            };-->
+<!--            document.getElementById('bt-book').onclick = function() {-->
+<!--                window.location.href = 'book.html';-->
+<!--            };-->
+<!--        </script>-->
+
+</body>
+</html>

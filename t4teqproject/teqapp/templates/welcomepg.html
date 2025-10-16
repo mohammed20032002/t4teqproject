@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Welcome to the Library</title>
+	<style>
+        .navbar {
+			width: 100%;
+			background: rgba(255,255,255,0.18);
+			box-shadow: 0 2px 8px rgba(31,38,135,0.18);
+			backdrop-filter: blur(6px);
+			-webkit-backdrop-filter: blur(6px);
+			display: flex;
+			justify-content: flex-end;
+			align-items: center;
+			padding: 10px 40px;
+			position: fixed;
+			top: 0;
+			left: 0;
+			z-index: 2;
+		}
+		.navbar label {
+	        display: inline-block;
+	        outline: none;
+			background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+			color: #fff;
+			border: none;
+			border-radius: 20px;
+			padding: 10px 28px;
+			font-size: 1rem;
+			font-weight: bold;
+			margin: 0px 30px 0px 0px;
+			cursor: pointer;
+			box-shadow: 0 2px 8px rgba(238,9,121,0.12);
+			transition: background 0.3s, transform 0.2s;
+		}
+		.navbar label:hover {
+			background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+			transform: scale(1.05);
+		}
+		.footer {
+			width: 100%;
+			background: rgba(255,255,255,0.18);
+			box-shadow: 0 -2px 8px rgba(31,38,135,0.18);
+			backdrop-filter: blur(6px);
+			-webkit-backdrop-filter: blur(6px);
+			color: #fff;
+			text-align: center;
+			padding: 18px 0 10px 0;
+			position: fixed;
+			bottom: 0;
+			left: 0;
+			font-size: 1.1rem;
+			z-index: 2;
+		}
+		.footer span {
+			margin: 0 18px;
+			display: inline-block;
+		}
+		body {
+			margin: 0;
+			padding: 0;
+			min-height: 100vh;
+			background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1500&q=80'); /* Library books image */
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			font-family: 'Segoe UI', 'Lucida Sans', Arial, sans-serif;
+		}
+		.overlay {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100vw;
+			height: 100vh;
+			background: rgba(0, 0, 0, 0.4);
+			z-index: 0;
+		}
+		.welcome-container {
+			position: relative;
+			z-index: 1;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			min-height: 100vh;
+		}
+		.welcome-title {
+			color: #fff;
+			font-size: 3rem;
+			font-weight: bold;
+			margin-bottom: 20px;
+			text-shadow: 2px 2px 8px #333;
+		}
+		.welcome-desc {
+			color: #f3f3f3;
+			font-size: 1.3rem;
+			margin-bottom: 40px;
+			text-align: center;
+			max-width: 500px;
+			text-shadow: 1px 1px 6px #222;
+		}
+		.role-btns {
+			display: flex;
+			gap: 30px;
+			justify-content: center;
+		}
+		.role-btn {
+			background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+			color: #fff;
+			border: none;
+			border-radius: 25px;
+			padding: 15px 40px;
+			font-size: 1.2rem;
+			font-weight: bold;
+			cursor: pointer;
+			box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+			transition: background 0.3s, transform 0.2s;
+		}
+		.role-btn:hover {
+			background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+			transform: scale(1.05);
+		}
+	</style>
+</head>
+<body>
+	<div class="navbar">
+<!--	<a href="admin.html"><button class="navbar-btn" name="bt" value="admin">Admin</button></a>-->
+<!--	<a href="stud.html"><button class="navbar-btn" name="bt" value="stud">Student</button></a>-->
+        <form method="get">
+            <a href="/goto/admin/"><label>Admin</label></a>
+            <a href="/goto/student/"><label>Student</label></a>
+        </form>>
+	</div>
+	<div style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:0;pointer-events:none;">
+		<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1500&q=80" style="width:100vw;height:100vh;object-fit:cover;filter:blur(8px);">
+	</div>
+	<div class="overlay"></div>
+	<div class="welcome-container" style="padding-top: 70px; padding-bottom: 60px;">
+		<div class="welcome-title">Welcome to the Library</div>
+		<div class="welcome-desc">Discover a world of books, resources, and knowledge. Our library offers a peaceful environment, a vast collection, and friendly staff to help you on your journey of learning and exploration. Start your adventure now!</div>
+	</div>
+	<div class="footer">
+		<span><strong>Contact:</strong> +91 9080319352</span>
+		<span><strong>Location:</strong> 123 Library Road, trichy</span>
+		<span><strong>Email:</strong> t4teqlibrary@email.com</span>
+	</div>
+</body>
+</html>

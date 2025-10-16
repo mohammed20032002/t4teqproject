@@ -1,0 +1,60 @@
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <title>Document</title>
+    <style>
+        table {
+            width: 90%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: rgba(255,255,255,0.95);
+            box-shadow: 0 4px 16px rgba(31,38,135,0.18);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+        th, td {
+            border: none;
+            padding: 14px 20px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        th {
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            color: #fff;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        tr:nth-child(even) {
+            background: #f7f7f7;
+        }
+        tr:hover {
+            background: #ffe0b2;
+            transition: background 0.3s;
+        }
+        @media (max-width: 600px) {
+            table { width: 100%; font-size: 0.95rem; }
+            th, td { padding: 8px 6px; }
+        }
+
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center"> BOOK RECORDS</h1>
+    <table>
+        <tr>
+            <th> BOOK ID</th>
+            <th> BOOK NAME</th>
+            <th> COURSE NAME</th>
+            <th> AUTHOR NAME</th>
+            <th> COUNT</th>
+        </tr>
+        {% for x in data %}
+        <tr>
+            {% for i in x %}
+            <td>{{i}}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

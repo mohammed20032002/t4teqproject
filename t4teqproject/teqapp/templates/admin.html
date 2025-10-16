@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: 'Segoe UI', 'Lucida Sans', Arial, sans-serif;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+        .admin {
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.18);
+            text-align: center;
+            color: #fff;
+            width: 350px;
+            padding: 30px 30px 20px 30px;
+            margin: 7% auto 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .admin h1 {
+            font-size: 2.2rem;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px #333;
+        }
+        .admin label {
+            font-size: 1.1rem;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: #ffeb3b;
+            font-weight: 500;
+        }
+        .admin input[type="text"],
+        .admin input[type="password"] {
+            width: 80%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.7);
+            color: #333;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .admin input[type="text"]:focus,
+        .admin input[type="password"]:focus {
+            background: #fff;
+        }
+        .admin .btn-warning {
+            width: 80%;
+            padding: 12px;
+            font-size: 1.1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+            border: none;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(238,9,121,0.15);
+            transition: background 0.3s, transform 0.2s;
+        }
+        .admin .btn-warning:hover {
+            background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+            transform: scale(1.05);
+        }
+        #loginError {
+            color: #ff6a00;
+            margin-top: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="overlay"></div>
+    <form method="get" action="/goto/auth/">
+        <div class="admin">
+            <h1>ADMIN LOGIN</h1>
+            <form id="adminLoginForm">
+                <label for="adminId">Admin ID</label><br>
+                <input type="text" id="adminId" name="adminId" placeholder="Enter Admin ID" required><br>
+                <label for="adminPassword">Password</label><br>
+                <input type="password" id="adminPassword" name="adminPassword" placeholder="Enter Password" required><br>
+                <input type="submit" value="Login" class="btn btn-warning">
+                <div id="loginError"></div>
+            </form>
+        </div>
+    </form>>
+    <script>
+        document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var adminId = document.getElementById('adminId').value;
+            var adminPassword = document.getElementById('adminPassword').value;
+            // Simple hardcoded credentials (change as needed)
+            if(adminId === 'admin' && adminPassword === 'library123') {
+                window.location.href = 'adminpage.html';
+            } else {
+                document.getElementById('loginError').textContent = 'Invalid Admin ID or Password.';
+            }
+        });
+    </script>
+</body>
+</html>
